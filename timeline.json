@@ -111,9 +111,9 @@
       }
     ],
     "listening": {
-      "total": 8965,
-      "uniqueArtists": 990,
-      "uniqueAlbums": 1825,
+      "total": 9084,
+      "uniqueArtists": 1001,
+      "uniqueAlbums": 1860,
       "monthlyCounts": [
         1366,
         980,
@@ -126,7 +126,7 @@
         296,
         319,
         714,
-        1190
+        1309
       ]
     },
     "highlights": [

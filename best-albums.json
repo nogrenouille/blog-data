@@ -1424,7 +1424,7 @@
     "artistName": "Agriculture",
     "releaseDate": "2025-10-03",
     "cover": "https://i.scdn.co/image/ab67616d00001e025d38a0a224bfdbf456ce443d",
-    "comment": "Découvrir le morceau 'Bodhidharma' en live dans une ancienne chapelle de Metz fait parti de mes plus beaux souvenirs de concert pour toujours.",
+    "comment": "<p>Découvrir le morceau &#39;Bodhidharma&#39; en live dans une ancienne chapelle de Metz fait parti de mes plus beaux souvenirs de concert pour toujours.</p>",
     "bestTrack": {
       "id": "1NoYnWzMQ1mY67jo7gDakq",
       "name": "Bodhidharma",
@@ -1491,7 +1491,7 @@
     "artistName": "Cloud Rat",
     "releaseDate": "2022-04-15",
     "cover": "https://i.scdn.co/image/ab67616d00001e02d6faa94931f9a1dcbfdba897",
-    "comment": "Voilà ce qui arrive quand un groupe de grindpunk décide de nous offrir un album de darkwave.",
+    "comment": "<p>Voilà ce qui arrive quand un groupe de grindpunk décide de nous offrir un album de darkwave.</p>",
     "bestTrack": {
       "id": "447CzHvbiaJsBwpPyaYAcy",
       "name": "Share",
@@ -1533,7 +1533,7 @@
     "artistName": "Mandy, Indiana",
     "releaseDate": "2026-02-06",
     "cover": "https://i.scdn.co/image/ab67616d00001e02515f91e90266ff3cdc78e7c8",
-    "comment": "Coucou, c'est la violence ! Mais pas comme on s'y attend.",
+    "comment": "<p>Coucou, c&#39;est la violence ! Mais pas comme on s&#39;y attend.</p>",
     "bestTrack": {
       "id": "19z11iXrItwqbl0otWcLCT",
       "name": "Magazine",

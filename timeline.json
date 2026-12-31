@@ -111,9 +111,9 @@
       }
     ],
     "listening": {
-      "total": 9093,
-      "uniqueArtists": 1002,
-      "uniqueAlbums": 1862,
+      "total": 9126,
+      "uniqueArtists": 1017,
+      "uniqueAlbums": 1885,
       "monthlyCounts": [
         1366,
         980,
@@ -126,9 +126,10 @@
         296,
         319,
         714,
-        1318
+        1351
       ]
     },
+    "comment": "<p>Une de mes années les moins musicales... à croire que je n&#39;avais pas la tête à ça :(</p>",
     "highlights": [
       {
         "date": "2026-08-15",
@@ -290,6 +291,7 @@
         977
       ]
     },
+    "comment": null,
     "highlights": [],
     "revelation": {
       "artist": {
@@ -429,6 +431,7 @@
         1120
       ]
     },
+    "comment": null,
     "highlights": [],
     "revelation": {
       "artist": {
@@ -568,6 +571,7 @@
         1120
       ]
     },
+    "comment": null,
     "highlights": [
       {
         "date": "2023-03-02",
@@ -722,6 +726,7 @@
         1361
       ]
     },
+    "comment": null,
     "highlights": [
       {
         "date": "2022-02-22",
@@ -883,6 +888,7 @@
         2494
       ]
     },
+    "comment": null,
     "highlights": [
       {
         "date": "2021-01-30",
@@ -1038,6 +1044,7 @@
         2379
       ]
     },
+    "comment": null,
     "highlights": [],
     "revelation": {
       "artist": {

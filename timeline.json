@@ -111,9 +111,9 @@
       }
     ],
     "listening": {
-      "total": 9126,
-      "uniqueArtists": 1017,
-      "uniqueAlbums": 1885,
+      "total": 9154,
+      "uniqueArtists": 1022,
+      "uniqueAlbums": 1893,
       "monthlyCounts": [
         1366,
         980,
@@ -126,10 +126,10 @@
         296,
         319,
         714,
-        1351
+        1379
       ]
     },
-    "comment": "<p>Une de mes années les moins musicales... à croire que je n&#39;avais pas la tête à ça :(</p>",
+    "comment": null,
     "highlights": [
       {
         "date": "2026-08-15",
